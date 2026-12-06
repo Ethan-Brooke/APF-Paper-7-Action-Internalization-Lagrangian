@@ -1,0 +1,15 @@
+{
+  "schema": "apf.publication_status.v1",
+  "updated": "2026-12-06",
+  "published_paper": {
+    "paper": 7,
+    "title": "APF Paper 7 \u2014 A Minimal Quantum of Action from Finite Admissibility",
+    "version": "2.16",
+    "version_doi": "10.5281/zenodo.22819578",
+    "url": "https://admissibilityphysics.com/papers/paper-7/"
+  },
+  "public_catalog": "https://admissibilityphysics.com/corpus.json",
+  "bundled_source_commit": "681e70bfa081bbf3b8d60ee531eda16e49ef248f",
+  "companion_snapshot_status": "historical; publication currency is not code currency",
+  "evidence_scope": "Read published assumptions and exact code before using a claim. Graphs are visualizations, not check execution."
+}
